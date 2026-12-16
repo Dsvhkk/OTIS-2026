@@ -119,7 +119,7 @@ previousError = error;
 
 > *Рис. 1. Прохождение модульных тестов*
 
-![](screentests.png)
+![](images/screentests.png)
 
 ## 5. Документация Doxygen
 
@@ -127,7 +127,7 @@ previousError = error;
 
 > *Рис. 2. Страница сгенерированной документации*
 
-![](screendoxygen.png)
+![](images/screendoxygen.png)
 
 ## 6. Результаты моделирования
 
@@ -137,13 +137,13 @@ previousError = error;
 
 *Рис. 3. Переходный процесс, модель 1.9*
 
-![](screen19test1.png)
+![](images/screen19test1.png)
 
-![](screen19test2.png)
+![](images/screen19test2.png)
 
 *Рис. 4. Управляющий сигнал, модель 1.9*
 
-![](screen19test3.png)
+![](images/screen19test3.png)
 
 ### 6.2. Модель 2.3
 
@@ -151,13 +151,13 @@ previousError = error;
 
 *Рис. 5. Переходный процесс, модель 2.3*
 
-![](screen23test1.png)
+![](images/screen23test1.png)
 
-![](screen23test2.png)
+![](images/screen23test2.png)
 
 *Рис. 6. Управляющий сигнал, модель 2.3*
 
-![](screen23test3.png)
+![](images/screen23test3.png)
 
 ### 6.3. Модель 3.7
 
@@ -165,13 +165,13 @@ previousError = error;
 
 *Рис. 7. Переходный процесс, модель 3.7*
 
-![](screen37test1.png)
+![](images/screen37test1.png)
 
-![](screen37test2.png)
+![](images/screen37test2.png)
 
 *Рис. 8. Управляющий сигнал, модель 3.7*
 
-![](screen37test3.png)
+![](images/screen37test3.png)
 
 
 ## 7. Выводы
